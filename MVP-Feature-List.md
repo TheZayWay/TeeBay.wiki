@@ -1,5 +1,8 @@
 # MVP List
 
+<img style="width: 400px; height: 300px;" alt="Screen Shot 2024-01-11 at 10 25 30 AM" src="https://github.com/TheZayWay/TeeBay/assets/121142977/ba972f78-31df-4ef9-b294-72acce9e62d3">
+
+
 TeeBay, an Ebay clone, is an ecommerce website for users to purchase and/or sell tee shirts.
 
 ## 1. New account creation, log in, log out, and guest/demo login
