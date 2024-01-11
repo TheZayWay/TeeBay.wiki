@@ -1,5 +1,4 @@
 # **Database Schema and Backend Routes**
-## **Database Schema**
 
 ![Updated-Db-Schema](https://github.com/TheZayWay/TeeBay/assets/121142977/549c8c35-2cc1-40b6-9b62-bbaa55bc7572)
 
