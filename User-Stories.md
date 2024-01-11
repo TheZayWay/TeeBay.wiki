@@ -56,26 +56,26 @@
 ### Viewing Tee Listings
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent product listings.
-  * When I'm on the `/listings` page:
+  * When I'm on the `/` page:
     * I can view the thirty most recently posted product listings.
       * So that I can view, sell, or purchase any tee shirt.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific product listing and its associated reviews.
-  * When I'm on the `/listings/:id` page:
+  * When I'm on the `/teeshirts/:id` page:
     * I can view the details of the tee shirt, as well as the associated reviews.
       * So that I can gather information, sell, or purchase the tee shirt.
 
 ### Updating Tee Listings
 
 * As a logged in user, I want to be able to edit my product listing by clicking an Edit button associated with the tee shirt.
-  * When I'm on the `/listings`, `/listings/:id`, or `/users/:id/listings` pages:
-    * I can click "Edit" to make permanent changes to product listings I have posted.
+  * When I'm on the `/listings` or `/teeshirts/:id/update` pages:
+    * I can click "Update Listing" to make permanent changes to product listings I have posted.
       * So that I can fix any errors I make in my listing.
 
 ### Deleting Tee Listings
 
 * As a logged in user, I want to be able to delete my product listing by clicking a Delete button associated with the tee shirt.
-  * When I'm on the `/listings`, `/listings/:id`, or `/users/:id/listings` pages:
+  * When I'm on the `/listings` or `/teeshirts/:id/update` pages:
     * I can click "Delete" to permanently delete a product listing I have posted.
       * So that when I realize I no longer want to sell a tee shirt, I can remove the listing completely. 
 
@@ -107,27 +107,27 @@
 ### Create a Tee Review
 
 * As a logged in user, I want to be able to post new tee shirt reviews on shirts I've purchased.
-  * When I'm on the `/listings/:id` page:
+  * When I'm on the `/teeshirts/:id` page:
     * I can create and submit a new product review.
       * So that I can share my thoughts on the product with others.
 
 ### Viewing Tee Reviews
 
 * As a logged in _or_ logged out user, I want to be able to view the most recent tee shirt reviews of a specific product.
-  * When I'm on the `/listings/:id` page:
+  * When I'm on the `/teeshirts/:id` page:
     * I can view the most recently posted product reviews.
       * So that I can view other buyer's thoughts on the product.
 
 ### Updating Tee Reviews
 
 * As a logged in user, I want to be able to edit my tee shirt review by clicking an Edit button associated with the tee shirt review.
-  * When I'm on the `/listings/:id` page:
+  * When I'm on the `/teeshirts/:id` page:
     * I can click "Edit" to make permanent changes to tee shirt review I have posted.
       * So that I can fix any errors I make in my review.
 
 ### Deleting Tee Reviews
 
 * As a logged in user, I want to be able to delete my tee shirt review by clicking a Delete button associated with the tee shirt review.
-  * When I'm on the `/listings/:id` page:
+  * When I'm on the `/teeshirts/:id` page:
     * I can click "Delete" and receive confirmation to permanently delete a tee shirt review I have posted.
       * So that when I realize I no longer want to review a tee shirt, I can remove the review completely. 
