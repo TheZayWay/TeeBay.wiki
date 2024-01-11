@@ -2,6 +2,8 @@
 
 TeeBay, an Ebay clone, is an ecommerce website for users to purchase and/or sell tee shirts.
 
+[[File:https://drive.google.com/file/d/18c7pkkaV0gqgd8NHg3GU9LaXrSBWwlFO/view?usp=sharing|400x300px]]
+
 ### 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
