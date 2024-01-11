@@ -26,18 +26,3 @@ TeeBay, an Ebay clone, is an ecommerce website for users to purchase and/or sell
 * Logged in users can edit and delete their own tee reviews.
 * All users can view tee reviews.
 
-## 5. Tee Likes
-
-* Logged in users can tee like.
-* Logged in users can remove their own tee like from tee listings and tee comments.
-* All users can see how many users have tee liked a tee listing or tee comment.
-
-## 6. Tee Watching
-
-* Logged in users can add tee shirts to their watchlist.
-
-## 7. Bonus Features
-
-* Display a list of tee shirts by brand name.
-* Logged in users can favorite other users for tee updates.
-* All users can find a specific tee shirt by searching. 
