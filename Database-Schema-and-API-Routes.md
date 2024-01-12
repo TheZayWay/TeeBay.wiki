@@ -1,6 +1,6 @@
 ## **Database Schema**
+![TeebayDiagram](https://github.com/TheZayWay/TeeBay/assets/121142977/118a3ec7-0070-4693-82f3-4b24289ec0ce)
 
-![Updated-Db-Schema](https://github.com/TheZayWay/TeeBay/assets/121142977/549c8c35-2cc1-40b6-9b62-bbaa55bc7572)
 
 ## **API-Routes**
 
